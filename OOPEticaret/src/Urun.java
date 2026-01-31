@@ -1,0 +1,27 @@
+public abstract class Urun {
+    private String ad;
+    private double fiyat;
+
+    public Urun(String ad, double fiyat) {
+        this.ad = ad;
+        this.fiyat = fiyat;
+    }
+
+    public abstract double kdvHesapla();
+
+    public String getAd() {
+        return ad;
+    }
+
+    public void setAd(String ad) {
+        this.ad = ad;
+    }
+
+    public double getFiyat() {
+        return fiyat;
+    }
+
+    public void setFiyat(double fiyat) {
+        this.fiyat = fiyat;
+    }
+}
